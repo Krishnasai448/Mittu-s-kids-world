@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Mittu Kids World</string>
+    <string name="app_tagline">Play • Learn • Listen • Explore</string>
+    <string name="content_desc_mittu">Mittu the friendly baby elephant</string>
+    <string name="content_desc_bunny">Bunny the playful rabbit</string>
+    <string name="content_desc_leo">Leo the adventurous lion cub</string>
+    <string name="content_desc_world_banner">Magical rainbow learning world</string>
+    <string name="content_desc_back">Go back</string>
+    <string name="content_desc_sound">Toggle sound</string>
+    <string name="content_desc_speak">Listen aloud</string>
+    <string name="content_desc_mic">Voice answer</string>
+    <string name="content_desc_parent">Parent Dashboard</string>
+    <string name="content_desc_language">Choose language</string>
+</resources>

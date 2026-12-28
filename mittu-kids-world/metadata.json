@@ -1,0 +1,6 @@
+{
+  "name": "Mittu Kids World",
+  "description": "An offline-first, ad-free, four-language children's learning world for ages 4–8 featuring Mittu, Bunny, and Leo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
