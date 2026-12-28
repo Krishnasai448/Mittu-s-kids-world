@@ -50,4 +50,4 @@ Managed centrally in `gradle/libs.versions.toml`:
 - Room `2.7.0` with KSP `2.3.14`
 - DataStore Preferences `1.1.7`
 - Coil Compose `2.7.0`
-- Robolectric `4.16.1` (pinned to `@Config(sdk = [36])`)
+- Robolectric `4.16.1` (pinned to `@Config(sdk = [35])`)

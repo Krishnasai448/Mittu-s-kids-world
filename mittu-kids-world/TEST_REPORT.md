@@ -1,7 +1,7 @@
 # Test Report — Mittu Kids World
 
 ## Verification Environment
-- Build & Test Runner: Gradle Kotlin DSL + Robolectric `4.16.1` (`@Config(sdk = [36])`) on cloud Linux container
+- Build & Test Runner: Gradle Kotlin DSL + Robolectric `4.16.1` (`@Config(sdk = [35])`) on cloud Linux container
 - Note: Physical Android emulator / ADB is not present in the build container; UI flows were validated by compilation and local JVM/Robolectric unit tests.
 
 ## Automated Tests (`app/src/test/java/com/example/MittuKidsWorldTest.kt`)
