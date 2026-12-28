@@ -10,6 +10,9 @@ on:
 jobs:
   build-android:
     runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: mittu-kids-world
 
     steps:
       - name: Check out repository
@@ -21,6 +24,7 @@ jobs:
           distribution: 'temurin'
           java-version: '17'
           cache: 'gradle'
+          cache-dependency-path: mittu-kids-world/gradle
 
       - name: Set up Android SDK
         uses: android-actions/setup-android@v3
@@ -56,7 +60,7 @@ jobs:
         if: steps.signing.outputs.configured == 'true'
         env:
           KEYSTORE_BASE64: ${{ secrets.KEYSTORE_BASE64 }}
-          KEYSTORE_PATH: ${{ github.workspace }}/my-upload-key.jks
+          KEYSTORE_PATH: ${{ github.workspace }}/mittu-kids-world/my-upload-key.jks
           STORE_PASSWORD: ${{ secrets.STORE_PASSWORD }}
           KEY_PASSWORD: ${{ secrets.KEY_PASSWORD }}
         run: ./gradlew :app:assembleRelease --stacktrace
@@ -65,7 +69,7 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: MittuKidsWorld-debug-apk
-          path: app/build/outputs/apk/debug/*.apk
+          path: mittu-kids-world/app/build/outputs/apk/debug/*.apk
           if-no-files-found: error
 
       - name: Upload Signed Release APK Artifact
@@ -73,5 +77,5 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: MittuKidsWorld-release-apk
-          path: app/build/outputs/apk/release/*.apk
+          path: mittu-kids-world/app/build/outputs/apk/release/*.apk
           if-no-files-found: warn
