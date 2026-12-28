@@ -3,7 +3,7 @@
 ## Requirements
 - **JDK**: 17 or newer (Temurin recommended)
 - **Android Studio**: Ladybug / Meerkat or newer with AGP 9.x support
-- **Android SDK**: `compileSdk 37`, `targetSdk 37`, `minSdk 24`
+- **Android SDK**: `compileSdk 36`, `targetSdk 36`, `minSdk 24`
 
 ## Local CLI Builds
 
